@@ -27,6 +27,8 @@ finish-args:
   - --filesystem=~/.var/app/
   ## GPU acceleration
   - --device=dri
+  ## System tray and desktop notifications
+  - --talk-name=org.kde.StatusNotifierWatcher
   ## Fix for GUI being too large on the steam deck
   - --env=WINIT_X11_SCALE_FACTOR=1
   ## Legacy compatibility to use "com.github.mtkennerly.ludusavi" instead of "com.mtkennerly.ludusavi"
@@ -50,7 +52,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/mtkennerly/ludusavi
-        tag: v0.31.0
+        tag: v0.32.1
+        commit: 13c0b1ef64132a0778dd005df4e9b831d2007f7d
         # x-checker-data:
         #   type: json
         #   url: https://api.github.com/repos/mtkennerly/ludusavi/latest
